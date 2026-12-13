@@ -3,7 +3,7 @@
 - 🌱 I’m currently learning ...MERN and Python
 - 📫 How to reach me ...sudharshnrajgovindan@gmail.com
 - 😄 Pronouns: ...He/Him
-- ⚡ Fun fact: ...I'm still in school!!!
+- ⚡ Fun fact: ...I'm still in uni!!
 
 <!---
 Sudharshan-raj/Sudharshan-raj is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
